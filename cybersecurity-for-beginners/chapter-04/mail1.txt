@@ -1,0 +1,11 @@
+From: "Notebook Bank" <help@notebook-bank.example>
+Reply-To: refund@quick-help.example
+To: alex@notebook.test
+Subject: URGENT: your account closes today
+Authentication-Results: mail.notebook.test; spf=fail; dkim=none;
+ dmarc=fail
+
+Dear customer,
+we saw a strange payment. Confirm your password in one hour:
+http://notebook-bank.example.login-check.test/confirm
+Do not call us. Our lines are busy.

@@ -1,0 +1,5 @@
+From: "Omar (your boss)" <omar.boss@freemail.example>
+Authentication-Results: mail.notebook.test; dmarc=pass
+Subject: Quick favor
+
+I am in a meeting. Buy five gift cards and send me the codes.

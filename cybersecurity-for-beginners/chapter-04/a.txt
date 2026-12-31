@@ -1,0 +1,5 @@
+From: "City Library" <news@library.example>
+Authentication-Results: mail.notebook.test; dmarc=pass
+Subject: Two books are due on Friday
+
+Renew them as usual on our site or at the desk.

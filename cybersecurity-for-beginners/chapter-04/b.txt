@@ -1,0 +1,6 @@
+From: "City Library" <news@library.example>
+Reply-To: fines@library-pay.test
+Authentication-Results: mail.notebook.test; dmarc=fail
+Subject: Pay your fine now or lose your card
+
+Pay here today: https://library.example.pay-now.test/fine
