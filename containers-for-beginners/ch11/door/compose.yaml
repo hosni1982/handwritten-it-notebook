@@ -1,0 +1,12 @@
+name: nb-secret
+
+services:
+  box:
+    image: alpine:3.23
+    command: cat /run/secrets/door_code
+    secrets:
+      - door_code
+
+secrets:
+  door_code:
+    file: door_code.txt

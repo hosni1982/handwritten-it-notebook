@@ -1,0 +1,22 @@
+name: nb-omar
+
+services:
+  web:
+    build: .
+    init: true
+    mem_limit: 8m
+    memswap_limit: 8m
+    ports:
+      - "127.0.0.1:8080:8000"
+    environment:
+      DB_HOST: db
+    depends_on:
+      - db
+
+  db:
+    image: redis:8-alpine
+    volumes:
+      - data:/data
+
+volumes:
+  data:

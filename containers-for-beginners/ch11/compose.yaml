@@ -1,0 +1,25 @@
+name: nb-visits
+
+services:
+  web:
+    build: .
+    init: true
+    ports:
+      - "127.0.0.1:8080:8000"
+    environment:
+      DB_HOST: db
+    depends_on:
+      - db
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 128m
+    pids_limit: 50
+
+  db:
+    image: redis:8-alpine
+    volumes:
+      - data:/data
+
+volumes:
+  data:
